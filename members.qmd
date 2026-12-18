@@ -58,15 +58,17 @@ All of the code for Dr. Fredston's published research, as well as numerous codin
 
 <br><br>
 
+## Lab alumni
+
+
 ::: img-float
 ![](images/theodore.png){style="float: left; margin: 10px; width: 20%; border-radius: 50%;"}
 :::
 
-**Theodore Tran** is a PhD student and a National Science Foundation Graduate Research Fellow interested in investigating questions of ecology among sharks and other large, mobile marine predators. He earned in BS in Marine Biology at San Jose University. He aims to integrate and synthesize interdisciplinary methods to establish factors and trends in migratory patterns and habitat use in light of anthropogenic impacts and climate change.
+**Theodore Tran** was a MS student in the lab from 2023-2026, studying questions of ecology among sharks and other large, mobile marine predators. He earned his BS in Marine Biology at San Jose University. His interests include to integrate and synthesize interdisciplinary methods to establish factors and trends in migratory patterns and habitat use in light of anthropogenic impacts and climate change.
 
 <br><br>
 
-## Lab alumni
 
 ::: img-float
 ![](images/bella.jpg){style="float: left; margin: 10px; width: 20%; border-radius: 50%;"}
